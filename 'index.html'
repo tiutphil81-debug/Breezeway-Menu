@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breezeway Restaurant & Bar Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    header img {
+      max-width: 120px;
+    }
+    h1 {
+      color: #2c3e50;
+      font-size: 1.8rem;
+    }
+    .menu-section {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .menu-section h2 {
+      color: #b5651d;
+    }
+    a.button {
+      display: block;
+      background: #b5651d;
+      color: white;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a.button:hover {
+      background: #8a4d15;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 0.8rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://via.placeholder.com/120x80.png?text=Breezeway+Restaurant" alt="Breezeway Restaurant Logo">
+    <h1>Breezeway Restaurant & Bar Menu</h1>
+  </header>
+
+  <div class="menu-section">
+    <h2>Restaurant Menu</h2>
+    <a href="#" class="button">View Menu (PDF)</a>
+    <a href="#" class="button">Order Now</a>
+  </div>
+
+  <div class="menu-section">
+    <h2>Bar Menu</h2>
+    <a href="#" class="button">View Menu (PDF)</a>
+    <a href="tel:+6751234567" class="button">Call to Order</a>
+  </div>
+
+  <footer>
+    Breezeway Restaurant © 2025
+  </footer>
